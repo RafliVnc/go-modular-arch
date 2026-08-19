@@ -89,6 +89,3 @@ func (h *UserHandler) Delete(c *gin.Context) {
 
 	response.SuccessResponse[any](c, http.StatusOK, "User deleted successfully", nil)
 }
-
-
-

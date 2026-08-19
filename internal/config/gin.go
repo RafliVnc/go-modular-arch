@@ -23,4 +23,3 @@ func NewGin() *gin.Engine {
 
 	return app
 }
-

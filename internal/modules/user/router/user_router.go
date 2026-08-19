@@ -28,5 +28,3 @@ func (r *Router) RegisterRoutes(
 	users.PUT("/:id", r.handler.Update)
 	users.DELETE("/:id", r.handler.Delete)
 }
-
-

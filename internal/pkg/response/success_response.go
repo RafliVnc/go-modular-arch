@@ -29,4 +29,3 @@ func SuccessResponse[T any](c *gin.Context, code int, message string, data T, op
 
 	c.JSON(code, res)
 }
-
