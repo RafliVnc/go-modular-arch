@@ -96,11 +96,14 @@ migrate -path migration/mysql -database "mysql://root:root@tcp(localhost:3306)/e
 
 ### Run Tests
 ```powershell
-# Run all unit and integration tests
-go test -v ./...
+# Run all unit tests
+go test -v ./internal/...
 
-# Run tests with coverage
-go test -cover ./...
+# Run unit tests with coverage
+go test -cover ./internal/...
+
+# Run end-to-end integration tests
+go test -v -tags=integration ./test/integration/...
 ```
 
 ### Format Code

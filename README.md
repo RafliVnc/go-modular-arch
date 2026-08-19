@@ -126,6 +126,7 @@ The server will start listening at `http://localhost:8080`.
 The full OpenAPI / Swagger 3.0 specification is available at **[docs/swagger.yml](docs/swagger.yml)**.
 
 ### Available Endpoints:
+
 - `GET /health` & `GET /api/health` — System and database health status
 - `POST /api/users` — Create user
 - `GET /api/users` — Get all users (supports optional search, filter, and pagination)
@@ -136,5 +137,5 @@ The full OpenAPI / Swagger 3.0 specification is available at **[docs/swagger.yml
 
 ## 🏗️ Architecture & Best Practices
 
-For in-depth architecture principles, cross-module dependency injection guidelines, and anti-patterns, refer to **[ARCHITECTURE.md](ARCHITECTURE.md)**.
-For CLI command cheat sheets (migrations, build, testing), refer to **[cmd.md](cmd.md)**.
+- **[ARCHITECTURE.md](ARCHITECTURE.md)** — Architectural principles, cross-module dependency injection guidelines, and anti-patterns.
+- **[cmd.md](cmd.md)** — CLI cheat sheet for database migrations, build, run, and testing commands.
